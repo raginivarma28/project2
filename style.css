@@ -1,0 +1,341 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #fffdf5 0%, #fff6d6 100%);
+  font-family: 'Poppins', sans-serif;
+  
+  padding-top: 100px; 
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-color: #704214; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 18px 60px;
+
+  box-shadow: 0 4px 20px rgba(112, 66, 20, 0.2); 
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 8%; 
+  min-height: 80vh;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.hero-text {
+  width: 80%; 
+  display: flex;
+  flex-direction: column;
+}
+
+.cartoon-title {
+  font-family:poppins;
+  font-size: 75px;
+  color: #f1a94e; 
+  -webkit-text-stroke: 3px #704214; 
+  text-shadow: 4px 4px 0px #704214; 
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero-desc {
+  font-size: 20px;
+  color: #5c4033; 
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 50px; 
+  cursor: pointer;
+  border: 3px solid #704214; 
+  box-shadow: 0 6px 0px #704214; 
+}
+
+.b1 {
+  background-color: #f1a94e;
+  color: #ffffff;
+}
+
+.b2 {
+  background-color: #49c5d3;
+  color: #ffffff;
+}
+
+.btn:hover {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0px #704214; 
+}
+
+
+.hero-image {
+  width: 45%; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+   
+  height: auto;
+  animation: float 4s ease-in-out infinite;
+  filter: drop-shadow(5px 15px 20px rgba(112, 66, 20, 0.15));
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+.token-section {
+  padding: 80px 8%;
+  text-align: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+
+.section-title {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 48px;
+  color: #f1a94e;
+  -webkit-text-stroke: 2px #704214;
+  text-shadow: 3px 3px 0px #704214;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+
+
+.token-cards-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap; 
+}
+
+
+.token-card {
+  background: #ffffff;
+  border: 3px solid #704214;
+  border-radius: 20px;
+  padding: 40px 25px;
+  flex: 1;
+  min-width: 280px;
+  position: relative;
+  box-shadow: 6px 6px 0px #704214; 
+  transition: all 0.3s ease;
+}
+
+
+.token-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 10px 10px 0px #704214;
+}
+
+
+
+
+.token-card h3 {
+  font-size: 26px;
+  color: #000000;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.token-card p {
+  font-size: 15px;
+  color: #000000;
+  line-height: 1.6;
+}
+
+
+.buy-section {
+  padding: 80px 8%;
+  text-align: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.buy-steps-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+
+.buy-card {
+  background: #ffffff;
+  border: 3px solid #704214;
+  border-radius: 20px;
+  padding: 40px 25px;
+  flex: 1;
+  min-width: 280px;
+  position: relative;
+  box-shadow: 6px 6px 0px #704214;
+  transition: all 0.3s ease;
+  text-align: left; 
+}
+
+.buy-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 10px 10px 0px #704214;
+}
+
+
+.step-num {
+  position: absolute;
+  top: -25px;
+  left: 30px;
+  width: 50px;
+  height: 50px;
+  background-color: #f1a94e;
+  border: 3px solid #704214;
+  border-radius: 50%;
+  color: #ffffff;
+  font-family: poppins;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 2px 2px 0px #704214;
+}
+
+
+.buy-card h3 {
+  font-size: 22px;
+  color: #000000;
+  margin-top: 15px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.buy-card p {
+  font-size: 15px;
+  color: #010000;
+  line-height: 1.6;
+}
+
+
+.buy-steps-container .buy-card:nth-child(2) .step-num {
+  background-color: #49c5d3; 
+}
+
+
+.site-footer {
+  background-color: #704214; 
+  color: #ffffff;
+  padding: 60px 8% 20px 8%;
+  margin-top: 80px;
+  border-top: 6px solid #f1a94e; 
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1); 
+}
+
+
+.footer-brand {
+  flex: 1;
+  min-width: 280px;
+}
+
+.footer-logo {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 36px;
+  color: #f1a94e;
+  -webkit-text-stroke: 1px #704214;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  font-size: 15px;
+  color: #fffdf5;
+  opacity: 0.85;
+  max-width: 360px;
+  line-height: 1.6;
+}
+
+
+.footer-links-group {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-col h4 {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 20px;
+  color: #f1a94e;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.footer-col a {
+  text-decoration: none;
+  color: #fffdf5;
+  font-size: 15px;
+  font-weight: 500;
+  opacity: 0.8;
+  transition: all 0.2s ease;
+}
+
+
+.footer-col a:hover {
+  opacity: 1;
+  color: #49c5d3; 
+  transform: translateX(3px);
+}
+
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 25px;
+  font-size: 14px;
+  color: #fffdf5;
+  opacity: 0.6;
+}
+
